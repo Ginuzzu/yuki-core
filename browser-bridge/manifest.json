@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Yuki Bridge",
+  "version": "0.1.0",
+  "description": "Связь между ChatGPT и Yuki Core",
+  "permissions": [
+    "nativeMessaging",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yuki-bridge@local"
+    }
+  }
+}
